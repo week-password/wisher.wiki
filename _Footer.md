@@ -1,0 +1,1 @@
+Обсуждение этой страницы можно найти [здесь](https://github.com/week-password/wisher/discussions/3).
