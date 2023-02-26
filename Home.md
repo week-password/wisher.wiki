@@ -1,1 +1,1 @@
-Welcome to the wisher wiki!
+Вики Вишера. Вэлком аборд!
