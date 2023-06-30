@@ -10,7 +10,7 @@
 `pattern`
 Поле содержит недопустимые символы
 
-`passwordmatch`
+`passworsdmatch`
 Пароли не совпадают
 
 `fileformat`
